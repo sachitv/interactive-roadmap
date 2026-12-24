@@ -34,9 +34,14 @@ const statusBg = {
   planned: "bg-purple-50",
 };
 
-export default function RoadmapItem(
-  { item, onClick, position, row, rowHeight, rowOffset }: RoadmapItemProps,
-) {
+export default function RoadmapItem({
+  item,
+  onClick,
+  position,
+  row,
+  rowHeight,
+  rowOffset,
+}: RoadmapItemProps) {
   const formatDate = (dateString: string) => {
     return new Date(dateString).toLocaleDateString("en-US", {
       month: "short",
