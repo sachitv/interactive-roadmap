@@ -58,9 +58,8 @@ export default function RoadmapVisualizer() {
   // Calculate date range
   const dateRange = useMemo(() => {
     // Ensure start is not after end
-    const startDate = timelineStart <= timelineEnd
-      ? timelineStart
-      : timelineEnd;
+    const startDate =
+      timelineStart <= timelineEnd ? timelineStart : timelineEnd;
     const endDate = timelineEnd >= timelineStart ? timelineEnd : timelineStart;
     return { startDate, endDate };
   }, [timelineStart, timelineEnd]);
@@ -68,8 +67,8 @@ export default function RoadmapVisualizer() {
   // Filter items
   const filteredItems = useMemo(() => {
     return roadmapItems.filter((item) => {
-      const statusMatch = statusFilter === "all" ||
-        item.status === statusFilter;
+      const statusMatch =
+        statusFilter === "all" || item.status === statusFilter;
       const ownerMatch = ownerFilter === "all" || item.owner === ownerFilter;
       // Overlap check: item overlaps selected date range
       const itemStart = new Date(item.startDate).getTime();
@@ -139,8 +138,8 @@ export default function RoadmapVisualizer() {
   // Calculate container height based on number of rows
   const maxRow = Math.max(0, ...itemsWithPositions.map((item) => item.row));
   const rowOffset = Math.round(rowHeight * 0.28); // proportional offset for first row center
-  const containerHeight = (maxRow + 1) * rowHeight +
-    Math.round(rowHeight * 0.7);
+  const containerHeight =
+    (maxRow + 1) * rowHeight + Math.round(rowHeight * 0.7);
 
   // Get unique owners for row labels (ordered by row index)
   const uniqueOwners = useMemo(() => {

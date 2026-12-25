@@ -85,7 +85,7 @@ npm run preview
 
 ### Lint
 ```bash
-npm run lint
+bun lint
 ```
 
 ### Environment Variables
@@ -93,7 +93,7 @@ npm run lint
 - Only variables prefixed with `VITE_` are exposed to the client (e.g. `VITE_API_URL=`).
 
 ### Use with Bun
-- Prerequisite: Bun 1.0+ installed (`bun -v`).
+- Prerequisite: Bun 1.5+ installed (`bun -v`).
 - Install dependencies:
   ```bash
   bun install
@@ -114,7 +114,7 @@ npm run lint
   ```
 - Lint:
   ```bash
-  bun run lint
+  bun lint
   ```
 
 ### Use with Deno

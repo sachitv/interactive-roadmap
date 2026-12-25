@@ -7,8 +7,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "fmt:check": "bun fmt --check src",
+    "verify": "bun check && bun lint && bun run fmt:check && bun run build"
   },
   "dependencies": {
     "lucide-react": "^0.344.0",
